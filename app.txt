@@ -1,4 +1,8 @@
 LINA 1 
 linea 2
 linea 3
+<<<<<<< HEAD
 Canvi alumne A
+=======
+quesito
+>>>>>>> 4cb804a15c038319f9ce12c5e9dc212048d91b2b
